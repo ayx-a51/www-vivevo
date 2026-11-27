@@ -62,11 +62,12 @@ a:focus-visible,summary:focus-visible{outline:3px solid var(--teal);outline-offs
 .pitch{margin-top:.85em;font-weight:800;font-size:clamp(1.2rem,2.2vw,1.55rem);letter-spacing:-.01em}
 /* Apple's and Google's official badges, unmodified: Apple's black App Store
    badge first, both the same height (40-56px), with at least a quarter of
-   that height as clear space. They shrink to stay side by side: together
-   they are at most 6.52 times as wide as tall (the French App Store badge
-   is the widest of the three). */
+   that height as clear space. Each page has the badges in its own language.
+   They shrink to stay side by side: the widest pair, the French one, is
+   3.163 (App Store) + 3.365 (Google Play) = 6.53 times as wide as tall, and
+   6.54 with the App Store badge's 127x40 width and height before it loads. */
 .stores{container-type:inline-size;display:flex;flex-wrap:wrap;gap:14px;margin-top:clamp(20px,2.8vw,32px)}
-.badge{--bh:clamp(40px,calc((100cqi - 14px) / 6.52),56px);display:block;border-radius:calc(var(--bh) * .18)}
+.badge{--bh:clamp(40px,calc((100cqi - 14px) / 6.54),56px);display:block;border-radius:calc(var(--bh) * .18)}
 .badge img{display:block;height:56px;width:auto}
 @supports (width:1cqi){.badge img{height:var(--bh)}}
 .badge:focus-visible{border-radius:calc(var(--bh) * .18)}
@@ -263,9 +264,11 @@ footer .copy{margin-left:auto;color:var(--body);font-size:.92rem}
   .shots li{scroll-snap-align:start}
   .shots.two{grid-auto-columns:min(42vw,240px);overflow-x:visible;margin-inline:0;padding-inline:0}
 }
-/* The two store links and the language switcher need about 610px side by
-   side; below that the badges in the hero, right under the header, carry
-   the store links alone. */
+/* The logo, the language switcher and the two store links need 545px side
+   by side, a 606px wide screen with the page margins; below 640px the badges
+   in the hero, right under the header, carry the store links alone. Smaller
+   text and tighter spacing would not bring them back down to phones: even
+   at .8rem with tight padding they need a 485px screen. */
 @media (max-width:640px){
   .top .toplink{display:none}
 }
