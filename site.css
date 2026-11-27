@@ -60,9 +60,16 @@ a:focus-visible,summary:focus-visible{outline:3px solid var(--teal);outline-offs
 .tag b{font-weight:800}
 .tag .w-mood{color:var(--mood)} .tag .w-energy{color:var(--energy)} .tag .w-prod{color:var(--prod)} .tag .w-diet{color:var(--diet)} .tag .w-rel{color:var(--rel)}
 .pitch{margin-top:.85em;font-weight:800;font-size:clamp(1.2rem,2.2vw,1.55rem);letter-spacing:-.01em}
-.play{display:inline-flex;align-items:center;gap:.7em;margin-top:clamp(20px,2.8vw,32px);background:var(--teal);color:#fff;text-decoration:none;font-weight:800;letter-spacing:.03em;font-size:clamp(.95rem,1.4vw,1.08rem);padding:.95em 1.5em;border-radius:15px;box-shadow:0 8px 22px rgba(17,123,131,.28)}
-.play .tri{width:0;height:0;border-left:.72em solid #fff;border-top:.46em solid transparent;border-bottom:.46em solid transparent}
-.play:hover{background:var(--teal-dk)}
+/* Apple's and Google's official badges, unmodified: Apple's black App Store
+   badge first, both the same height (40-56px), with at least a quarter of
+   that height as clear space. They shrink to stay side by side: together
+   they are at most 6.52 times as wide as tall (the French App Store badge
+   is the widest of the three). */
+.stores{container-type:inline-size;display:flex;flex-wrap:wrap;gap:14px;margin-top:clamp(20px,2.8vw,32px)}
+.badge{--bh:clamp(40px,calc((100cqi - 14px) / 6.52),56px);display:block;border-radius:calc(var(--bh) * .18)}
+.badge img{display:block;height:56px;width:auto}
+@supports (width:1cqi){.badge img{height:var(--bh)}}
+.badge:focus-visible{border-radius:calc(var(--bh) * .18)}
 .free{margin-top:14px;color:var(--body);font-size:.86rem;letter-spacing:.1em;text-transform:uppercase;font-weight:700}
 
 /* A real screenshot in a white phone. The captures are 1080x2400, so the
@@ -218,7 +225,7 @@ details .dbody p+p{margin-top:.7em}
   .cta h2 .hollow{color:#fff;-webkit-text-stroke:clamp(2.6px,.44vw,4.6px) var(--teal);paint-order:stroke fill}
 }
 .cta .petals{margin-top:clamp(16px,2.4vw,26px)}
-.cta .play{margin-top:clamp(20px,3vw,34px)}
+.cta .stores{margin-top:clamp(20px,3vw,34px)}
 
 /* ---------- footer ---------- */
 footer{border-top:1px solid var(--line);padding-block:clamp(26px,3.8vw,44px);margin-top:clamp(28px,4.5vw,60px);background:var(--mist-soft)}
@@ -256,8 +263,13 @@ footer .copy{margin-left:auto;color:var(--body);font-size:.92rem}
   .shots li{scroll-snap-align:start}
   .shots.two{grid-auto-columns:min(42vw,240px);overflow-x:visible;margin-inline:0;padding-inline:0}
 }
-@media (max-width:440px){
+/* The two store links and the language switcher need about 610px side by
+   side; below that the badges in the hero, right under the header, carry
+   the store links alone. */
+@media (max-width:640px){
   .top .toplink{display:none}
+}
+@media (max-width:440px){
   .top .langs a{padding:.55em .5em}
   .tiles{grid-template-columns:1fr}
   .fcard{display:none}
