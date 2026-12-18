@@ -96,6 +96,9 @@ section{padding-block:clamp(44px,6.5vw,96px)}
 .k-diet .knum,.k-diet .klab{color:var(--diet)} .k-diet .knum{background:#E3F1E4}
 .k-energy .knum,.k-energy .klab{color:var(--energy)} .k-energy .knum{background:#FBEADF}
 .k-prod .knum,.k-prod .klab{color:var(--prod)} .k-prod .knum{background:#EFE4F5}
+/* The step numbers are small, so on their tinted pills they take a darker
+   shade of their colour, for 4.5:1 contrast. */
+.knum{color:var(--teal-dk)} .k-diet .knum{color:#1B5E20} .k-energy .knum{color:#B33F00} .k-prod .knum{color:var(--prod)}
 section h2{font-size:clamp(1.7rem,3.6vw,2.6rem);font-weight:800;letter-spacing:-.02em;line-height:1.1}
 .lead{margin-top:.7em;color:var(--body);font-size:clamp(1rem,1.5vw,1.15rem);max-width:62ch}
 .sechead{margin-bottom:clamp(26px,4vw,48px)}

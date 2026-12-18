@@ -1,15 +1,111 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://vivevo.net/</loc><lastmod>2026-10-15</lastmod></url>
-  <url><loc>https://vivevo.net/de/</loc><lastmod>2026-10-15</lastmod></url>
-  <url><loc>https://vivevo.net/fr/</loc><lastmod>2026-10-15</lastmod></url>
-  <url><loc>https://vivevo.net/es/</loc><lastmod>2026-10-15</lastmod></url>
-  <url><loc>https://vivevo.net/data_deletion.html</loc><lastmod>2026-11-18</lastmod></url>
-  <url><loc>https://vivevo.net/de/datenloeschung.html</loc><lastmod>2026-11-18</lastmod></url>
-  <url><loc>https://vivevo.net/fr/suppression-donnees.html</loc><lastmod>2026-11-18</lastmod></url>
-  <url><loc>https://vivevo.net/es/eliminacion-datos.html</loc><lastmod>2026-11-18</lastmod></url>
-  <url><loc>https://vivevo.net/privacy.html</loc><lastmod>2026-11-18</lastmod></url>
-  <url><loc>https://vivevo.net/de/datenschutz.html</loc><lastmod>2026-11-18</lastmod></url>
-  <url><loc>https://vivevo.net/fr/confidentialite.html</loc><lastmod>2026-11-18</lastmod></url>
-  <url><loc>https://vivevo.net/es/privacidad.html</loc><lastmod>2026-11-18</lastmod></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://vivevo.net/</loc>
+    <lastmod>2026-11-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vivevo.net/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://vivevo.net/de/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://vivevo.net/fr/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://vivevo.net/es/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vivevo.net/"/>
+  </url>
+  <url>
+    <loc>https://vivevo.net/de/</loc>
+    <lastmod>2026-11-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vivevo.net/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://vivevo.net/de/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://vivevo.net/fr/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://vivevo.net/es/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vivevo.net/"/>
+  </url>
+  <url>
+    <loc>https://vivevo.net/fr/</loc>
+    <lastmod>2026-11-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vivevo.net/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://vivevo.net/de/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://vivevo.net/fr/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://vivevo.net/es/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vivevo.net/"/>
+  </url>
+  <url>
+    <loc>https://vivevo.net/es/</loc>
+    <lastmod>2026-11-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vivevo.net/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://vivevo.net/de/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://vivevo.net/fr/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://vivevo.net/es/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vivevo.net/"/>
+  </url>
+  <url>
+    <loc>https://vivevo.net/privacy.html</loc>
+    <lastmod>2026-11-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vivevo.net/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://vivevo.net/de/datenschutz.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://vivevo.net/fr/confidentialite.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://vivevo.net/es/privacidad.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vivevo.net/privacy.html"/>
+  </url>
+  <url>
+    <loc>https://vivevo.net/de/datenschutz.html</loc>
+    <lastmod>2026-11-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vivevo.net/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://vivevo.net/de/datenschutz.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://vivevo.net/fr/confidentialite.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://vivevo.net/es/privacidad.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vivevo.net/privacy.html"/>
+  </url>
+  <url>
+    <loc>https://vivevo.net/fr/confidentialite.html</loc>
+    <lastmod>2026-11-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vivevo.net/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://vivevo.net/de/datenschutz.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://vivevo.net/fr/confidentialite.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://vivevo.net/es/privacidad.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vivevo.net/privacy.html"/>
+  </url>
+  <url>
+    <loc>https://vivevo.net/es/privacidad.html</loc>
+    <lastmod>2026-11-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vivevo.net/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://vivevo.net/de/datenschutz.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://vivevo.net/fr/confidentialite.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://vivevo.net/es/privacidad.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vivevo.net/privacy.html"/>
+  </url>
+  <url>
+    <loc>https://vivevo.net/data_deletion.html</loc>
+    <lastmod>2026-11-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vivevo.net/data_deletion.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://vivevo.net/de/datenloeschung.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://vivevo.net/fr/suppression-donnees.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://vivevo.net/es/eliminacion-datos.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vivevo.net/data_deletion.html"/>
+  </url>
+  <url>
+    <loc>https://vivevo.net/de/datenloeschung.html</loc>
+    <lastmod>2026-11-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vivevo.net/data_deletion.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://vivevo.net/de/datenloeschung.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://vivevo.net/fr/suppression-donnees.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://vivevo.net/es/eliminacion-datos.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vivevo.net/data_deletion.html"/>
+  </url>
+  <url>
+    <loc>https://vivevo.net/fr/suppression-donnees.html</loc>
+    <lastmod>2026-11-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vivevo.net/data_deletion.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://vivevo.net/de/datenloeschung.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://vivevo.net/fr/suppression-donnees.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://vivevo.net/es/eliminacion-datos.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vivevo.net/data_deletion.html"/>
+  </url>
+  <url>
+    <loc>https://vivevo.net/es/eliminacion-datos.html</loc>
+    <lastmod>2026-11-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vivevo.net/data_deletion.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://vivevo.net/de/datenloeschung.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://vivevo.net/fr/suppression-donnees.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://vivevo.net/es/eliminacion-datos.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vivevo.net/data_deletion.html"/>
+  </url>
 </urlset>
