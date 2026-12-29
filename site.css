@@ -199,7 +199,7 @@ details .dbody p+p{margin-top:.7em}
 .chart figcaption span{display:block;color:var(--body);font-size:.85rem;margin-top:2px}
 .chips{margin-top:clamp(20px,3vw,30px);display:flex;flex-wrap:wrap;gap:10px}
 .chips span{display:inline-flex;align-items:center;gap:.5em;border:1px solid var(--line);background:#fff;border-radius:999px;padding:.5em 1em;font-size:.86rem;font-weight:700;color:var(--body)}
-.chips .ic{width:15px;height:15px;color:var(--teal)}
+.chips .ic{width:15px;height:15px;color:var(--teal);flex:none}
 
 /* ---------- plus band ---------- */
 .plus{display:flex;gap:16px;align-items:flex-start;border:1px solid #F3DFAE;border-radius:18px;background:linear-gradient(135deg,#FFF8E7,#FFFFFF 70%);padding:clamp(18px,2.6vw,26px);color:var(--body);font-size:.98rem}
