@@ -11,23 +11,6 @@
       "max_percent": 65,
       "stores": {
         "app_store": {
-          "show_until": "2027-01-05",
-          "usual": {
-            "CHE": ["CHF", "18.00"]
-          }
-        }
-      }
-    },
-    {
-      "id": "new-year-2027",
-      "product": "vivevo_lifetime",
-      "starts": "2027-01-01",
-      "ends": "2027-01-10",
-      "title": { "en": "New Year offer", "de": "Neujahrsangebot", "fr": "Offre du Nouvel An", "es": "Oferta de Año Nuevo" },
-      "min_percent": 30,
-      "max_percent": 65,
-      "stores": {
-        "app_store": {
           "usual": {
             "AFG": ["USD", "19.99"],
             "AGO": ["USD", "19.99"],
@@ -57,6 +40,7 @@
             "BTN": ["USD", "19.99"],
             "BWA": ["USD", "19.99"],
             "CAN": ["CAD", "24.99"],
+            "CHE": ["CHF", "18.00"],
             "CHL": ["CLP", "22990"],
             "CHN": ["CNY", "148.00"],
             "CIV": ["USD", "22.99"],
